@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 30 20% 7%;
+    --foreground: 40 30% 90%;
+    --card: 30 15% 12%;
+    --card-foreground: 40 30% 90%;
+    --popover: 30 15% 12%;
+    --popover-foreground: 40 30% 90%;
+    --primary: 43 96% 56%;
+    --primary-foreground: 30 20% 7%;
+    --secondary: 30 15% 18%;
+    --secondary-foreground: 40 30% 90%;
+    --muted: 30 10% 20%;
+    --muted-foreground: 40 15% 60%;
+    --accent: 43 80% 45%;
+    --accent-foreground: 30 20% 7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 30 15% 20%;
+    --input: 30 15% 20%;
+    --ring: 43 96% 56%;
+    --radius: 0.75rem;
+    --hero-overlay: linear-gradient(to bottom, hsla(30, 20%, 7%, 0.3), hsla(30, 20%, 7%, 0.6));
+    --gold-glow: 0 0 30px hsla(43, 96%, 56%, 0.3);
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap');
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Lora', serif;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
